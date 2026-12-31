@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://0MaVis0.github.io/MAVIS-exchange-auto/sitemap.xml
